@@ -1,0 +1,10 @@
+body { font-family: Tahoma, Arial, sans-serif; background-color: #17181d; color: #eeeeee; margin: 0; }
+.side { float: right; width: 250px; min-height: 100vh; background-color: #22232b; border-left: 4px solid #e08a00; padding: 30px 22px; box-sizing: border-box; }
+.side h1 { color: #f5a623; line-height: 1.3; }
+.course { color: #f5a623; font-weight: bold; }
+.content { margin-right: 290px; padding: 26px; }
+section { background-color: #22232b; border: 1px solid #3a3b46; border-radius: 6px; padding: 18px 22px; margin-bottom: 18px; }
+h2 { color: #f5a623; margin-top: 0; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #3a3b46; padding: 9px; text-align: right; }
+th { background-color: #33313a; color: #f5a623; }
